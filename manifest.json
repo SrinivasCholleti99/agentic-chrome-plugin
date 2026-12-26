@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Agentic AI Plugin",
+  "version": "1.0",
+  "description": "A minimal Chrome extension that runs a multi-step LLM agent loop with custom tools.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ]
+}

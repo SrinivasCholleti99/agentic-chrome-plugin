@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      width: 360px;
+      padding: 12px;
+      margin: 0;
+      background: #f9fafb;
+      color: #111827;
+    }
+    h3 { margin: 0 0 8px; font-size: 16px; }
+    input, textarea, button {
+      width: 100%;
+      box-sizing: border-box;
+      margin-bottom: 8px;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #d1d5db;
+      font-size: 13px;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:disabled { background: #93c5fd; }
+    .step {
+      background: white;
+      border-left: 3px solid #2563eb;
+      padding: 8px;
+      margin-top: 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    }
+    .tool { border-left-color: #d97706; }
+    .result { border-left-color: #059669; }
+    .final { border-left-color: #7c3aed; font-weight: 500; }
+    .error { border-left-color: #dc2626; color: #991b1b; }
+  </style>
+</head>
+<body>
+  <h3>Agentic AI Math Plugin</h3>
+  <input id="apiKey" type="password" placeholder="Paste Gemini API Key" />
+  <textarea id="prompt" rows="2">Calculate the sum of the exponential values of the first 6 Fibonacci numbers.</textarea>
+  <button id="runBtn">Run Agent</button>
+  <div id="log"></div>
+
+  <script src="tools.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
